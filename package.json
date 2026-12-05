@@ -3,12 +3,12 @@
   "version": "1.0.0",
   "private": true,
   "description": "Blockcity: a platform of small 3D places in the browser - obby, race, lava, coins, sandbox, slide - with an avatar (three.js, fan concept)",
-  "author": "ALEXalesha",
+  "author": "MechtaFork",
   "license": "MIT",
-  "homepage": "https://alexalesha.github.io/BlockCity/",
+  "homepage": "https://mechtafork.github.io/BlockCity/",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/ALEXalesha/BlockCity.git"
+    "url": "git+https://github.com/MechtaFork/BlockCity.git"
   },
   "scripts": {
     "test": "playwright test",
